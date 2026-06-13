@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Güdülerin Dansı | instinctnight.com</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0a0a0a; color: #e5e5e5; font-family: 'Inter', sans-serif; }
+        .neon-pink { text-shadow: 0 0 10px #ff007f, 0 0 20px #ff007f; }
+        .glass-panel { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+
+    <div class="glass-panel p-8 rounded-2xl w-full max-w-md text-center shadow-2xl">
+        <h1 class="text-4xl font-bold text-pink-500 mb-6 neon-pink">Dürtülerin Dansı</h1>
+        
+        <!-- Giriş Formu -->
+        <form class="space-y-4">
+            <input type="text" placeholder="Kullanıcı Adı" class="w-full bg-black/50 p-3 rounded-lg border border-pink-500/30 focus:outline-none focus:border-pink-500">
+            <input type="password" placeholder="Şifre" class="w-full bg-black/50 p-3 rounded-lg border border-pink-500/30 focus:outline-none focus:border-pink-500">
+            
+            <div class="flex items-center text-sm text-gray-400">
+                <input type="checkbox" class="mr-2 accent-pink-500">
+                <span>18 yaşından büyüğüm.</span>
+            </div>
+            
+            <button class="w-full bg-pink-600 hover:bg-pink-700 transition-colors py-3 rounded-lg font-bold">GİRİŞ YAP</button>
+        </form>
+
+        <div class="mt-6 flex justify-between text-xs text-gray-500">
+            <a href="#" class="hover:text-pink-400">Yeni Kayıt</a>
+            <a href="#" class="hover:text-pink-400">Şifremi Unuttum</a>
+        </div>
+    </div>
+
+</body>
+</html>
